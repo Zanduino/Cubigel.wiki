@@ -7,4 +7,5 @@
 [readSettings()](https://github.com/SV-Zanshin/Cubigel/wiki/readSettings())  
 [requestSettings()](https://github.com/SV-Zanshin/Cubigel/wiki/requestSettings())  
 [readTiming()](https://github.com/SV-Zanshin/Cubigel/wiki/readTiming())  
+[TimerISR()](https://github.com/SV-Zanshin/Cubigel/wiki/TimerISR())  
 
