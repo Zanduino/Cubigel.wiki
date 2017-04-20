@@ -3,4 +3,8 @@
 [Installation](https://github.com/SV-Zanshin/Cubigel/wiki/Installation)  
 [Class Instantiation](https://github.com/SV-Zanshin/Cubigel/wiki/Class-Instantiation)  
 ## Public Functions
-[ScanForDevices()](https://github.com/SV-Zanshin/DSFamily/wiki/ScanForDevices())  
+[readValues()](https://github.com/SV-Zanshin/Cubigel/wiki/readValues())  
+[readSettings()](https://github.com/SV-Zanshin/Cubigel/wiki/readSettings())  
+[requestSettings()](https://github.com/SV-Zanshin/Cubigel/wiki/requestSettings())  
+[readTiming()](https://github.com/SV-Zanshin/Cubigel/wiki/readTiming())  
+
