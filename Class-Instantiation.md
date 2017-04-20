@@ -7,15 +7,16 @@ As part of class instantiation, the library will create an interrupt using TIMER
 ***
 
 ### Example:
-    // Example for a fridge/freezer using an ATMega 2560 and software ports 52 and 53 for the fridge//
-    // and hardware serial 1 for the freezer data                                                   //
-    const uint8_t  FRIDGE_RX_PIN = 52; // Pin for fridge serial receive                             //
-    const uint8_t  FRIDGE_TX_PIN = 53; // Pin for fridge serial transmit                            //
-    SoftwareSerial FridgeSerial(FRIDGE_RX_PIN,FRIDGE_TX_PIN); // Instantiate Fridge software port   //
-    CubigelClass   Cubigel(&FridgeSerial,&Serial1);           // Instantiate Cubigel library        //
+    // Example for a fridge/freezer using an ATMega 2560 and software ports //
+    //  52 and 53 for the fridgeand hardware serial 1 for the freezer data  //
+    const uint8_t  FRIDGE_RX_PIN = 52; // Pin for fridge serial receive     //
+    const uint8_t  FRIDGE_TX_PIN = 53; // Pin for fridge serial transmit    //
+    SoftwareSerial FridgeSerial(FRIDGE_RX_PIN,// Instantiate Fridge software//
+                               FRIDGE_TX_PIN);// serial port                //
+    CubigelClass   Cubigel(&FridgeSerial,&Serial1);// Instantiate Cubigel   //
     
     ...
     
     void loop() {
-      Cubigel.readValues(0,RPM,mA,CommsErrors,CubigelError); // get collected readings //
+      Cubigel.readValues(0,RPM,mA,CommsErrors,CubigelError);// get readings //
     } // of main loop
