@@ -9,5 +9,3 @@ The manufacturer has published several documents regarding communicating with th
 Details are available at the [GitHub DSFamily Wiki](https://github.com/SV-Zanshin/Cubigel/wiki)
 
 
-![Zanshin Logo](https://www.sv-zanshin.com/images/gif/zanshinkanjitiny.gif) <img src="https://www.sv-zanshin.com/images/gif/zanshintext.gif" width="75"/>
-
