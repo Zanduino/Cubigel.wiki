@@ -1,3 +1,5 @@
+[![Build Status](https://travis-ci.org/Zanduino/Cubigel.svg?branch=master)](https://travis-ci.com/Zanduino/Cubigel)
+
 # Cubigel library
 <img src="https://github.com/SV-Zanshin/Cubigel/blob/master/Images/HuayiCompressor.png" width="175" align="right"/> *Arduino* library for communicating with any compressor in the [Cubigel family](http://www.huayicompressor.es/) which uses their proprietery [FDC1](https://www.sv-zanshin.com/r/manuals/cubigel_fdc1_communication_protocol.pdf) communication protocol. The library allows reading the programmed compressor settings as well as the data sentences that are sent twice a second from the compressor.
 Currently the library is limited to accessing 2 devices simultaneously, but it can easily be modified to support more; this limit was chosen to minimize memory usage and simplify implementation; particularly as most installations will have at most 2 compressors - one for the refrigerator and one for the freezer.
